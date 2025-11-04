@@ -259,9 +259,6 @@ vendor/firmware/CAMERA_ICP.elf
 vendor/bin/batterysecret
 vendor/etc/init/init.batterysecret.rc
 
-# Display
-vendor/etc/qdcm_calib_data_samsung_ea8076_fhd_cmd_dsi_panel.xml
-
 # Fingerprint
 vendor/lib64/hw/fingerprint.goodix_fod.so:vendor/lib64/hw/fingerprint.goodix_fod.default.so;FIX_SONAME
 vendor/lib64/libarm_proxy_skel.so
