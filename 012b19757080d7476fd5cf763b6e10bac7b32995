@@ -16,6 +16,24 @@
       "message": "It cannot even do 720p@60fps?",
       "revId": "012b19757080d7476fd5cf763b6e10bac7b32995",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "26e21244_9cb1f941",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34612
+      },
+      "writtenOn": "2026-12-28T18:57:45Z",
+      "side": 1,
+      "message": "Sadly, yes",
+      "parentUuid": "6e3f76ce_dbb227c2",
+      "revId": "012b19757080d7476fd5cf763b6e10bac7b32995",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
