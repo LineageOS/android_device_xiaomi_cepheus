@@ -31,6 +31,9 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libaudioroute.so', 'libaudioroute-v34.so'),
     'vendor/lib64/camera/components/com.qti.node.watermark.so': blob_fixup()
         .add_needed('libpiex_shim.so'),
+    'vendor/lib64/hw/camera.qcom.so': blob_fixup()
+        .sig_replace('02 82 93 52 e0 43 06 91 01 01 80 52 ff cb 00 f9', '21 00 00 14 e0 43 06 91 01 01 80 52 ff cb 00 f9')
+        .sig_replace('0c a0 80 52 2c 00 a0 72 1f 00 0c 6b 81 00 00 54 2d 00 80 52 6d 33 05 b9', '0c a0 80 52 2c 00 a0 72 1f 00 0c 6b 1f 20 03 d5 2d 00 80 52 6d 33 05 b9'),
     (
         'vendor/lib64/libalLDC.so',
         'vendor/lib64/libalAILDC.so',
